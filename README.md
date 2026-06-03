@@ -1,0 +1,1 @@
+# MSC-computer-science-applications-of-AI
